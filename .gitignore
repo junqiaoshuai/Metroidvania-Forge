@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+
+# VSCode
+.vscode
+
+# JetBrains
+.idea
+
+# macOS
+.DS_Store
+
+# AI
+.claude
+AGENTS.md
